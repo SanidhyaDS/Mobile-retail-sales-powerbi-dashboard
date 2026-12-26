@@ -1,0 +1,210 @@
+{
+  "name": "Mobile Retail Neon Shine Theme (1080p)",
+  "dataColors": [
+    "#E2E8F0",
+    "#00F0FF",
+    "#FF5E00",
+    "#3B82F6",
+    "#FF0055",
+    "#B829EA",
+    "#00FF9D",
+    "#FFE600"
+  ],
+  "background": "#070913",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#00F0FF",
+  "good": "#00FF9D",
+  "neutral": "#FFE600",
+  "bad": "#FF2A5F",
+  "maximum": "#00F0FF",
+  "center": "#10162F",
+  "minimum": "#475569",
+  "textClasses": {
+    "callout": {
+      "fontSize": 36,
+      "fontFace": "Segoe UI Bold",
+      "color": "#FFFFFF"
+    },
+    "title": {
+      "fontSize": 16,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "header": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#CBD5E1"
+    },
+    "label": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#94A3B8"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#10162F"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#00F0FF"
+              }
+            },
+            "radius": 10
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#00F0FF"
+              }
+            },
+            "position": "Outer",
+            "preset": "Custom"
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#10162F"
+              }
+            },
+            "alignment": "left",
+            "fontSize": 16
+          }
+        ],
+        "labels": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "valueAxis": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "legend": [
+          {
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#070913"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#030408"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#00F0FF"
+              }
+            },
+            "fontSize": 36
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#A5B4FC"
+              }
+            },
+            "fontSize": 13
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#070913"
+              }
+            },
+            "textSize": 13
+          }
+        ],
+        "header": [
+          {
+            "textSize": 14
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "textSize": 12
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "grid": [
+          {
+            "textSize": 12
+          }
+        ]
+      }
+    }
+  }
+}
