@@ -9,7 +9,7 @@ An interactive, end-to-end **Microsoft Power BI** business intelligence dashboar
 ## 🖼️ Dashboard Preview
 <!-- OPTION A: Keep the line below if your screenshot is uploaded at assets/Mobile_sales_dashboard.png -->
 <!-- OPTION B: Or delete the line below and drag & drop your .png file directly here in GitHub -->
-![Mobile Retail Sales Dashboard Preview](Assets/Mobile_sales_dashboard.png)
+![Mobile Retail Sales Dashboard Preview](Mobile-Retail-Sales-Dashboard/Assets/Mobile_sales_dashboard.png)
 
 ---
 
