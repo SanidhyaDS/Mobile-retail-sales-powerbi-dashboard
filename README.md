@@ -4,6 +4,7 @@ An interactive, end-to-end **Microsoft Power BI** business intelligence dashboar
 
 ## 🎥 Interactive Dashboard Demo
 <!-- DRAG & DROP YOUR .MP4 VIDEO DEMO ON THE EMPTY LINE BELOW IN THE GITHUB EDITOR -->
+https://github.com/user-attachments/assets/67a2e3e8-93a4-4a42-9d5f-3ff25f44f5a0
 
 
 ## 🖼️ Dashboard Preview
@@ -126,6 +127,6 @@ Day Number = SWITCH('Mobile Sales'[Day Name], "Monday", 1, "Tuesday", 2, "Wednes
 ## 👤 Author
 * * **Sanidhya Shekhar** — [LinkedIn Profile](https://www.linkedin.com/in/sanidhya-shekhar) | [GitHub Profile](https://github.com/SanidhyaDS)
 
-https://github.com/user-attachments/assets/44ed8150-1d70-4dd6-9642-f0ab2eee8ee4
+
 
 
